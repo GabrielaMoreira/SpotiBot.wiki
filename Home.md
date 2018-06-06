@@ -12,4 +12,4 @@ Converse com ele agora mesmo: [@theSpotiBot](http://t.me/theSpotiBot)
 
 ### Rodando sua versão
 
-Se você quiser rodar o SpotiBot também, siga as instruções em [instalação]((https://github.com/GabrielaMoreira/SpotiBot/wiki/instalacao)
+Se você quiser rodar o SpotiBot também, siga as instruções em [instalação](https://github.com/GabrielaMoreira/SpotiBot/wiki/instalacao)
