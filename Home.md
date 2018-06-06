@@ -1,6 +1,6 @@
 ###  O que é o SpotiBot
 
-O SpotiBot é um bot para o [Telegram](https://telegram.org/) que se conecta com a [API do Spotify](https://developer.spotify.com/documentation/web-api/) para encontrar músicas e álbuns que possam interessar o usuário. 
+O SpotiBot é um bot para o [Telegram](https://telegram.org/) que se conecta com a [API do Spotify](https://developer.spotify.com/documentation/web-api/) para encontrar músicas e álbuns que possam interessar quem está falando com ele.
 
 Converse com ele agora mesmo: [@theSpotiBot](http://t.me/theSpotiBot)
 
