@@ -6,9 +6,9 @@ Converse com ele agora mesmo: [@theSpotiBot](http://t.me/theSpotiBot)
 
 ### O que ele pode fazer?
 
-* [`/lancamentos`](https://github.com/GabrielaMoreira/SpotiBot/wiki/lancamentos) lista os mais novos álbuns adicionados.
+* [`/lancamentos`](https://github.com/GabrielaMoreira/SpotiBot/wiki/Lançamentos) lista os mais novos álbuns adicionados.
 
-* [`/similar`](https://github.com/GabrielaMoreira/SpotiBot/wiki/similar)` música|artista` encontra músicas recomendadas a partir de uma música ou artista.
+* [`/similar`](https://github.com/GabrielaMoreira/SpotiBot/wiki/Similar)` música|artista` encontra músicas recomendadas a partir de uma música ou artista.
 
 ### Rodando sua versão
 
