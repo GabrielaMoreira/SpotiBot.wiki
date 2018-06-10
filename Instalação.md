@@ -13,7 +13,7 @@ Sugere-se o uso do [pip](https://pip.pypa.io/en/stable/installing/) para instala
 
 ### Credenciais
 
-Lembre-se de alterar o arquivo [credenciais.py](https://github.com/GabrielaMoreira/SpotiBot/blob/master/credenciais.py) para conter seus credenciais.
+Lembre-se de alterar o arquivo [credenciais.env](https://github.com/GabrielaMoreira/SpotiBot/blob/master/credenciais.env) para conter seus credenciais.
 * `SPOTIPY_CLIENT_ID`, `SPOTIPY_CLIENT_SECRET` e `SPOTIPY_REDIRECT_URI` podem ser obtidos depois de registrar sua aplicação no [Spotify Developer](https://developer.spotify.com/dashboard/). O campo `SPOTIPY_REDIRECT_URI` é usado apenas para verificação na fase de autenticação, então é necessário apenas que seu conteúdo seja alguma URI autorizada na Dashboard.
 * `TELEGRAM_BOT_TOKEN` pode ser obtido com uma conversa com o pai dos bots do Telegram, o [@BotFather](http://t.me/BotFather).
 
