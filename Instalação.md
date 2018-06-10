@@ -1,15 +1,16 @@
 ### Dependências
 
-Sugere-se o uso do [pip](https://pip.pypa.io/en/stable/installing/) para instalar os pacotes necessários.
+Sugere-se o uso do [pipenv](https://docs.pipenv.org/) para instalar os pacotes necessários. Basta rodar:
 
-* Pacote para conectar com a [API de Bots do Telegram](https://core.telegram.org/bots/api):
-`# pip install telepot`
-* Pacote para conectar com a [API do Spotify](https://developer.spotify.com/documentation/web-api/):
-`# pip install spotipy`
-* Pacote para _fuzzy string matching_:
-`# pip install fuzzywuzzy`
-* Pacote para arquivos JSON:
-`# pip install simplejson`
+`$ pipenv install`
+
+Assim, serão instalados os pacotes:
+
+* `telepot`: Pacote para conectar com a [API de Bots do Telegram](https://core.telegram.org/bots/api)
+* `spotipy`: Pacote para conectar com a [API do Spotify](https://developer.spotify.com/documentation/web-api/)
+* `fuzzywuzzy`: Pacote para _fuzzy string matching_
+* `simplejson`: Pacote para arquivos JSON
+* `python-dotenv`: Pacote para carregar arquivos `.env` com os credenciais.
 
 ### Credenciais
 
